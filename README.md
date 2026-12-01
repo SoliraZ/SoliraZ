@@ -80,7 +80,7 @@ Full-stack, front-end leaning. Trained at Holberton School, based between Lyon a
 
 ### `05` On the drawing board
 
-- **VizBoard:** security audit and login on preview deploys, before it goes public.
+- **VizBoard:** final polish before it goes public.
 - **Two Roblox games:** one about catching creatures, one about digging to the other side of the Earth.
 - **A free Premiere Pro panel for Valorant creators:** killfeed, chat and asset library. Still on paper.
 
