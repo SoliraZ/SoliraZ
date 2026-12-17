@@ -86,4 +86,4 @@ Full-stack, front-end leaning. Trained at Holberton School, based between Lyon a
 
 <br>
 
-<p align="right"><sub><!-- REV:START --><code>Sheet 01 / 01 · drawn by H. Karkouch · rev. 2026-12-16</code><!-- REV:END --></sub></p>
+<p align="right"><sub><!-- REV:START --><code>Sheet 01 / 01 · drawn by H. Karkouch · rev. 2026-12-17</code><!-- REV:END --></sub></p>
